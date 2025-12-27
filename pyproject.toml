@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lob-matching-engine"
+version = "0.1.0"
+description = "Deterministic limit order book matching engine"
+requires-python = ">=3.10"
+authors = [{ name = "LOB Team" }]
+readme = "README.md"
+dependencies = []
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = {find = {where = ["src"]}}
